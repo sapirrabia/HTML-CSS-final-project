@@ -1,0 +1,145 @@
+.main-footer {
+  background-color: var(--primary-blue);
+  color: #ccc;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding: 20px 40px;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.footer-logo img {
+  width: 50px;
+  height: 50px;
+}
+
+.footer-links {
+  margin-bottom: 20px;
+}
+
+.footer-links a {
+  color: #ccc;
+  text-decoration: none;
+  margin: 0 15px;
+}
+
+.social-icons-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 20px 0;
+}
+
+.social-icons-footer li {
+  list-style: none;
+}
+
+.social-icons-footer li a {
+  width: 40px;
+  height: 40px;
+  background-color: #fff;
+  text-align: center;
+  line-height: 40px;
+  font-size: 15px;
+  margin: 0 10px;
+  display: block;
+  border-radius: 50%;
+  position: relative;
+  overflow: hidden;
+  border: 3px solid #fff;
+  z-index: 1;
+}
+
+
+.social-icons-footer li a .icon {
+  position: relative;
+  color: #262626;
+  transition: .5s;
+  z-index: 3;
+}
+
+.social-icons-footer li a:hover .icon {
+  color: #fff;
+  transform: rotateY(360deg);
+}
+
+.social-icons-footer li a::before {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #f00;
+  transition: .5s;
+  z-index: 2;
+}
+
+.social-icons-footer li a:hover::before {
+  top: 0;
+}
+
+.social-icons-footer li:nth-child(1) a::before {
+  background: #3b5999;
+}
+
+.social-icons-footer li:nth-child(2) a::before {
+  background: #55acee;
+}
+
+.social-icons-footer li:nth-child(3) a::before {
+  background: #0077b5;
+}
+
+.social-icons-footer li:nth-child(4) a::before {
+  background: #dd4b39;
+}
+
+.phone-number{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    padding: 20px 20px;
+}
+
+.phone-number img{
+    width: 30px;
+    height: 30px;
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+  }
+
+  .footer-logo,
+  .social-icons-footer,
+  .phone-number,
+  .footer-container p {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .social-icons-footer {
+    justify-content: center;
+  }
+}
